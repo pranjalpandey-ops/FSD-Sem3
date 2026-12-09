@@ -1,0 +1,26 @@
+{
+  "name": "fsd",
+  "version": "1.0.0",
+  "description": "FSD Sem3 student API",
+  "main": "studentApp.js",
+  "scripts": {
+    "start": "node studentApp.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pranjalpandey-ops/FSD-Sem3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pranjalpandey-ops/FSD-Sem3/issues"
+  },
+  "homepage": "https://github.com/pranjalpandey-ops/FSD-Sem3#readme"
+}
