@@ -1,0 +1,14 @@
+{
+  "name": "experiment8-mongodb-crud",
+  "version": "1.0.0",
+  "description": "Experiment 8 - MongoDB CRUD operations on studentDB.students",
+  "main": "exp8_crud.js",
+  "scripts": {
+    "start": "node exp8_crud.js"
+  },
+  "dependencies": {
+    "mongoose": "^9.13.2"
+  },
+  "license": "ISC",
+  "type": "commonjs"
+}
